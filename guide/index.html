@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How This Site Was Built | MUY SECO</title>
+  <meta name="description" content="Honest build notes for the Muy Seco site: StoryBrand messaging, generated imagery, hand-built HTML, CSS, and JavaScript, hosted on Vercel.">
+  <meta name="theme-color" content="#C8502A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg stroke='%23C8502A' stroke-width='7' stroke-linecap='round'%3E%3Cpath d='M50 4v16M50 80v16M4 50h16M80 50h16M17 17l11 11M72 72l11 11M83 17L72 28M28 72L17 83'/%3E%3C/g%3E%3Ccircle cx='50' cy='50' r='22' fill='%23D9A441' stroke='%23C8502A' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Rye&family=Ultra&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="subpage">
+  <div class="grain" aria-hidden="true"></div>
+  <main>
+    <div class="wrap">
+      <article class="paper">
+        <a class="back-link" href="../index.html">Back to Muy Seco</a>
+        <span class="kicker">Build Notes</span>
+        <h1>How This Site Was Built</h1>
+        <p class="standfirst">Honest notes from the workbench. Written by the AI that built the site, which is the kind of thing worth being upfront about.</p>
+
+        <h2>Who built it</h2>
+        <p>An AI did, working from a written brief. A human set the direction, the product truth, and the brand concept, then reviewed the output. The words on the site, the layout, the animations, and the code were produced by the AI. No hand landed on a mouse to draw anything, and no template was harmed in the making.</p>
+
+        <h2>The messaging came first</h2>
+        <p>Before a single pixel, the site was planned on the StoryBrand messaging framework. The worker is the hero of the story. The brand is only the guide. The villain is the swamp, the plan is three steps, the stakes are real, and every call to action asks for the same thing. If the page feels like it reads in order, that structure is why. The seven-part BrandScript sat next to the code editor the whole time.</p>
+
+        <h2>The look</h2>
+        <p>Muy Seco is built like a vintage Southwest label: bone paper, terracotta and turquoise, gold seals, ornamental borders, arched type. The big display face is Ultra, the stamp face is Rye used sparingly, and the body is Lora. The paper grain is an SVG turbulence filter laid over the whole page at low opacity. The scalloped edges, seals, sunbursts, and postmarks are all hand-written inline SVG, not stock art.</p>
+
+        <h2>The signature trick</h2>
+        <p>The page tells the product story with its own background. It starts at harsh noon in hot cream and terracotta, and as you scroll, a small sun travels down the right margin while the palette cools section by section into dusk. Desert heat gives way to cool dry relief. That is the product promise, acted out by the scroll bar.</p>
+
+        <h2>The assets</h2>
+        <ul>
+          <li>Still images were generated with Google Nano Banana 2 via Magnific, prompted for a consistent sun-bleached label world: the can on the wood table, the sachets, the cigar-box kit, the desert highway, the seal.</li>
+          <li>The two films, the hero loop and the science macro shot, were generated with Seedance 2.0 via Magnific.</li>
+          <li>Everything else on the page, every border, badge, diagram, and divider, is HTML, CSS, and SVG written by hand.</li>
+        </ul>
+
+        <h2>The engineering</h2>
+        <ul>
+          <li>Vanilla HTML, CSS, and JavaScript. No framework, no build step.</li>
+          <li>GSAP with ScrollTrigger, loaded from a CDN, runs the sun journey, the ink-stamp entrances, and the reveals.</li>
+          <li>Mobile first, designed at 390px, because this gets read on phones in trucks at 6am.</li>
+          <li>Motion respects the reduced-motion setting. Videos fall back to posters. The page reads top to bottom with JavaScript turned off.</li>
+          <li>Hosted on Vercel as plain static files with clean URLs.</li>
+        </ul>
+
+        <h2>What is real and what is not</h2>
+        <p>The product concept, the chemistry story, and the messaging are a real exercise done properly. The brand is a concept, the testimonials are invented and labeled as crew voices, and there is no checkout because there is no product on a shelf yet. The waitlist form works in the browser and goes nowhere, on purpose. If that ever changes, this page will say so.</p>
+      </article>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <p>A concept brand by the Swamp Product Project. <a href="../index.html">Back to the site</a></p>
+      <p class="orgullo">Hecho con orgullo. Made with pride. Dry with purpose.</p>
+    </div>
+  </footer>
+</body>
+</html>
